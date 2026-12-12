@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Application Tracker Template — Track Job Applications & Follow-Ups | ₹499</title>
+<meta name="description" content="A private, browser-only job application tracker template. Track statuses, follow-up dates and next steps locally — no account, no server. Free sample demo; full template ₹499 one-time.">
+<meta name="keywords" content="job application tracker, application tracker template, job search tracker, follow-up tracker, interview tracker">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tracker.productbyronee.me/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Application Tracker Template — ₹499">
+<meta property="og:description" content="Track job applications, statuses and follow-ups privately in your browser. Free sample demo included.">
+<meta property="og:url" content="https://tracker.productbyronee.me/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Application Tracker Template — ₹499">
+<meta name="twitter:description" content="Private, browser-only job application tracker. Free sample demo; full template ₹499 one-time.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Application Tracker Template","description":"Browser-only job application tracker template with statuses, follow-up dates, search, filters and CSV export. Sample data only in the public demo.","url":"https://tracker.productbyronee.me/","offers":{"@type":"Offer","price":"499","priceCurrency":"INR","availability":"https://schema.org/InStock"}}
+</script>
+<style>
+:root{--bg:#f6f7fb;--surface:#fff;--surface2:#eef1f8;--text:#141824;--muted:#5b6478;--border:#d9deea;--accent:#4f46e5;--accent2:#7c3aed;--on-accent:#fff;--good:#067647;--warn:#b54708;--bad:#b42318;--shadow:0 10px 30px rgba(20,24,40,.10);--radius:16px}
+html[data-theme="dark"]{--bg:#0d1017;--surface:#161b26;--surface2:#1e2536;--text:#eef1f8;--muted:#a7b0c2;--border:#2b3448;--accent:#818cf8;--accent2:#a78bfa;--on-accent:#10131c;--good:#32d583;--warn:#fdb022;--bad:#f97066;--shadow:0 10px 30px rgba(0,0,0,.45)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px 64px}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--border)}
+.top-in{max-width:1120px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.05rem;margin-right:auto}
+.brand span{color:var(--accent)}
+nav a{margin-right:16px;text-decoration:none;color:var(--muted);font-weight:600;font-size:.93rem}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:10px;padding:9px 16px;font-weight:600;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{border-color:var(--accent)}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--on-accent);border:none}
+html[data-theme="dark"] .btn-primary{color:#fff}
+.hero{padding:44px 0 8px;text-align:center}
+.hero h1{font-size:clamp(1.8rem,4.5vw,2.9rem);line-height:1.15;margin:0 0 12px}
+.hero p{color:var(--muted);max-width:680px;margin:0 auto 20px;font-size:1.05rem}
+.price-chip{display:inline-block;background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:6px 16px;font-weight:700;margin-bottom:18px}
+.sample-banner{background:#fff4e5;color:#7a3b00;border:1px solid #f5c26b;border-radius:12px;padding:12px 16px;margin:22px 0;font-weight:600;text-align:center}
+html[data-theme="dark"] .sample-banner{background:#2b1f08;color:#ffd08a;border-color:#7a5510}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin:20px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:18px 0}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;text-align:center}
+.stat b{display:block;font-size:1.7rem}
+.stat span{color:var(--muted);font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.toolbar input[type="search"],.toolbar select,input,select,textarea{font:inherit;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:9px 12px}
+.toolbar input[type="search"]{flex:1;min-width:180px}
+.spacer{flex:1}
+.table-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:820px}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--border);vertical-align:top;font-size:.94rem}
+th{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.78rem;font-weight:700;background:var(--surface2);border:1px solid var(--border);white-space:nowrap}
+.badge.interview{background:#e0e7ff;color:#3730a3}.badge.offer{background:#d3f8df;color:#05603a}
+.badge.rejected,.badge.withdrawn{background:#fee4e2;color:#912018}
+html[data-theme="dark"] .badge.interview{background:#26264d;color:#c7d2fe}
+html[data-theme="dark"] .badge.offer{background:#06351f;color:#6ce9a6}
+html[data-theme="dark"] .badge.rejected,html[data-theme="dark"] .badge.withdrawn{background:#4a1612;color:#fda29b}
+.due{color:var(--warn);font-weight:700}.overdue{color:var(--bad);font-weight:800}
+.muted{color:var(--muted)}.small{font-size:.87rem}
+.row-actions button{padding:5px 10px;font-size:.85rem;margin-right:6px}
+form.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+form.grid label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:.9rem}
+form.grid .full{grid-column:1/-1}
+dialog{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:var(--text);max-width:640px;width:calc(100% - 32px);padding:24px;box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(10,12,20,.55)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.feature{background:var(--surface2);border-radius:12px;padding:16px}
+.feature h3{margin:0 0 6px;font-size:1rem}.feature p{margin:0;color:var(--muted);font-size:.93rem}
+.pricing{text-align:center}
+.pricing .amount{font-size:2.6rem;font-weight:800}
+ol.steps{text-align:left;max-width:620px;margin:16px auto;color:var(--muted)}
+ol.steps li{margin:8px 0}
+.unlock-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.unlock-row input{min-width:240px;text-transform:uppercase}
+.msg{min-height:1.4em;font-weight:600}
+.msg.ok{color:var(--good)}.msg.err{color:var(--bad)}
+details{border-top:1px solid var(--border);padding:12px 0}
+summary{cursor:pointer;font-weight:700}
+details p,details li{color:var(--muted)}
+footer{color:var(--muted);text-align:center;padding:28px 18px;border-top:1px solid var(--border);font-size:.9rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:640px){nav{display:none}.hero{padding-top:28px}th,td{padding:9px 7px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <div class="brand">Application<span>Tracker</span> Template</div>
+  <nav aria-label="Main">
+    <a href="#demo">Demo</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#policies">Policies</a>
+  </nav>
+  <button id="themeBtn" type="button" aria-label="Toggle dark or light theme">🌙 Dark</button>
+  <a class="btn btn-primary" href="#pricing">Get the template — ₹499</a>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="price-chip">Free sample demo · Full template ₹499 one-time</div>
+    <h1>Track every job application.<br>Never miss a follow-up.</h1>
+    <p>A private, browser-only tracker for your job search: statuses, follow-up dates and next steps, saved only on your own device. No account, no server, no spreadsheet chaos.</p>
+    <a class="btn btn-primary" href="#demo">Try the free demo</a>
+    <a class="btn" href="#pricing">Unlock the full template</a>
+  </section>
+
+  <div class="sample-banner" role="note">⚠️ SAMPLE DATA ONLY — every company and role below is fictional and shown for demonstration. This public demo contains no real applications, companies or contacts. Your own entries stay in your browser.</div>
+
+  <section id="demo" aria-label="Application tracker demo">
+    <div class="stats" id="stats"></div>
+    <div class="card">
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search company, role or next step…" aria-label="Search applications">
+        <select id="statusFilter" aria-label="Filter by status"><option value="">All statuses</option></select>
+        <select id="sortBy" aria-label="Sort applications">
+          <option value="followUp">Sort: follow-up date</option>
+          <option value="applied">Sort: applied date</option>
+          <option value="company">Sort: company A–Z</option>
+        </select>
+        <span class="spacer"></span>
+        <button id="exportBtn" type="button">⬇ Export CSV</button>
+        <button id="resetBtn" type="button">Reset to sample data</button>
+        <button id="addBtn" class="btn-primary" type="button">+ Add application</button>
+      </div>
+      <p class="small muted" id="limitNote"></p>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Company</th><th>Role</th><th>Status</th><th>Applied</th><th>Follow-up</th><th>Priority</th><th>Next step</th><th>Actions</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <p class="small muted">Data is stored only in this browser (localStorage). Clearing browser data removes it — export a CSV backup regularly (full template).</p>
+    </div>
+  </section>
+
+  <section id="features" class="card">
+    <h2>What you get</h2>
+    <div class="features">
+      <div class="feature"><h3>📋 Full pipeline tracking</h3><p>Saved → Applied → Screening → Interview → Final Round → Offer, plus Rejected and Withdrawn.</p></div>
+      <div class="feature"><h3>⏰ Follow-up dates</h3><p>Overdue and due-soon follow-ups are highlighted so no thread goes cold.</p></div>
+      <div class="feature"><h3>🔒 Private by design</h3><p>Everything lives in your browser's local storage. Nothing is uploaded anywhere.</p></div>
+      <div class="feature"><h3>🔍 Search, filter, sort</h3><p>Find any application instantly by company, role, status or follow-up date.</p></div>
+      <div class="feature"><h3>⬇ CSV export (paid)</h3><p>Back up or analyse your search in a spreadsheet with one click.</p></div>
+      <div class="feature"><h3>♾️ Unlimited rows (paid)</h3><p>The free demo holds up to 10 applications. The full template removes the limit.</p></div>
+    </div>
+  </section>
+
+  <section id="pricing" class="card pricing">
+    <h2>Full template</h2>
+    <div class="amount">₹499</div>
+    <p class="muted">One-time payment · Unlimited applications · CSV export · Yours to keep and reuse for your own job search</p>
+    <ol class="steps">
+      <li>Pay <strong>exactly ₹499</strong> via the secure Razorpay link below.</li>
+      <li>In the payment note, write: <strong>“Application Tracker Template”</strong> plus the email address where you want your activation code sent.</li>
+      <li>Send your payment screenshot / UTR reference to the seller via <a href="https://productbyronee.me" rel="noopener">productbyronee.me</a>.</li>
+      <li>After payment verification, your activation code is issued within <strong>24–48 hours</strong>. Enter it below to unlock unlimited rows and CSV export on this device.</li>
+    </ol>
+    <a class="btn btn-primary" href="https://razorpay.me/@roneemedhilabs" target="_blank" rel="noopener noreferrer">Pay ₹499 via Razorpay</a>
+    <p class="small muted">Pay the exact amount (₹499) with the note above so your payment can be matched and verified. Activation is manual, after verification — it is not instant or automatic.</p>
+    <div class="unlock-row">
+      <input id="unlockCode" type="text" placeholder="Enter activation code" aria-label="Activation code" autocomplete="off">
+      <button id="unlockBtn" type="button">Unlock full template</button>
+    </div>
+    <p class="msg" id="unlockMsg" role="status"></p>
+  </section>
+
+  <section id="policies" class="card">
+    <h2>Policies</h2>
+    <details><summary>Privacy policy</summary>
+      <p>This is a static web page. Your application entries are stored only in your own browser (localStorage) and are never sent to, or seen by, the seller or any server. The public demo shows fictional sample data only. Payment is processed by Razorpay on their own page; the seller receives only the payment confirmation details Razorpay provides (such as amount, note and payer details you enter there), used solely to verify payment and issue your activation code. No analytics or advertising trackers are included in this template.</p>
+    </details>
+    <details><summary>Delivery &amp; activation</summary>
+      <p>After you pay exactly ₹499 with the note “Application Tracker Template” plus your email, and send your payment screenshot/UTR for verification, your activation code is issued within 24–48 hours of successful verification. The code unlocks unlimited rows and CSV export in this template on your device. Keep your code private; it is for your personal use.</p>
+    </details>
+    <details><summary>Refund policy</summary>
+      <p>This is a digital product. If your payment is verified but your activation code is not delivered within 48 hours, or the template is materially defective and cannot be fixed, you may request a full refund of ₹499. Once an activation code has been issued and used, refunds are not available except where required by law. Payments of the wrong amount, or without the required note, may delay verification — contact the seller with your UTR reference so it can be matched.</p>
+    </details>
+    <details><summary>Terms of use</summary>
+      <p>The template is licensed for your personal job-search use. You may not resell, redistribute, share your activation code publicly, or republish the template as your own product. The tracker is provided “as is” as an organisational aid; it does not guarantee interviews, offers or employment outcomes. Because data is stored locally in your browser, you are responsible for your own backups (CSV export).</p>
+    </details>
+  </section>
+</main>
+
+<footer>Application Tracker Template · Sample-data demo · Your data never leaves your browser · <a href="https://productbyronee.me" rel="noopener">productbyronee.me</a></footer>
+
+<dialog id="editDialog" aria-labelledby="dialogTitle">
+  <h2 id="dialogTitle">Add application</h2>
+  <form class="grid" id="editForm" method="dialog">
+    <label>Company *<input name="company" required maxlength="80" placeholder="e.g. Example Labs"></label>
+    <label>Role *<input name="role" required maxlength="100" placeholder="e.g. Product Manager"></label>
+    <label>Status<select name="status" id="formStatus"></select></label>
+    <label>Priority<select name="priority"><option>High</option><option selected>Medium</option><option>Low</option></select></label>
+    <label>Applied date<input name="applied" type="date"></label>
+    <label>Follow-up date<input name="followUp" type="date"></label>
+    <label class="full">Next step<input name="nextStep" maxlength="140" placeholder="e.g. Send follow-up email"></label>
+    <label class="full">Notes<textarea name="notes" rows="3" maxlength="500" placeholder="Private notes — stored only in your browser"></textarea></label>
+    <div class="full" style="display:flex;gap:10px;justify-content:flex-end">
+      <button type="button" id="cancelBtn">Cancel</button>
+      <button type="submit" class="btn-primary">Save application</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+"use strict";
+var STATUSES=["Saved","Applied","Screening","Interview","Final Round","Offer","Rejected","Withdrawn"];
+var FREE_LIMIT=10;
+var STORE_KEY="application-tracker-demo-v1";
+var UNLOCK_KEY="application-tracker-unlocked-v1";
+var UNLOCK_HASH="9bf698341e2bc5c43f6680d5845f950a17340257b11819bc3f02e3db10107291";
+function isoOffset(days){var d=new Date();d.setDate(d.getDate()+days);return d.toISOString().slice(0,10);}
+var SAMPLE=[
+ {id:"s1",company:"Acme Cloud (Sample)",role:"Senior Product Manager (Sample)",status:"Interview",priority:"High",applied:isoOffset(-14),followUp:isoOffset(1),nextStep:"Prepare for panel round (sample)",notes:"Fictional sample row."},
+ {id:"s2",company:"Nimbus Health (Sample)",role:"Product Lead (Sample)",status:"Applied",priority:"High",applied:isoOffset(-6),followUp:isoOffset(2),nextStep:"Send follow-up email (sample)",notes:"Fictional sample row."},
+ {id:"s3",company:"BrightCart (Sample)",role:"Growth Product Manager (Sample)",status:"Screening",priority:"Medium",applied:isoOffset(-9),followUp:isoOffset(0),nextStep:"Recruiter screen this week (sample)",notes:"Fictional sample row."},
+ {id:"s4",company:"Orbital Finance (Sample)",role:"Head of Product (Sample)",status:"Saved",priority:"Medium",applied:"",followUp:isoOffset(4),nextStep:"Tailor CV and apply (sample)",notes:"Fictional sample row."},
+ {id:"s5",company:"GreenGrid Energy (Sample)",role:"AI Product Manager (Sample)",status:"Final Round",priority:"High",applied:isoOffset(-21),followUp:isoOffset(-1),nextStep:"Chase final-round outcome (sample)",notes:"Fictional sample row."},
+ {id:"s6",company:"PixelWorks Studio (Sample)",role:"Product Manager (Sample)",status:"Offer",priority:"High",applied:isoOffset(-30),followUp:isoOffset(3),nextStep:"Review offer terms (sample)",notes:"Fictional sample row."},
+ {id:"s7",company:"Harbor Logistics (Sample)",role:"Platform Product Manager (Sample)",status:"Rejected",priority:"Low",applied:isoOffset(-25),followUp:"",nextStep:"Ask for feedback (sample)",notes:"Fictional sample row."}
+];
+var state={items:load(),editingId:null};
+function load(){try{var raw=localStorage.getItem(STORE_KEY);if(raw){var p=JSON.parse(raw);if(Array.isArray(p))return p;}}catch(e){}return SAMPLE.slice();}
+function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify(state.items));}catch(e){}}
+function isUnlocked(){try{return localStorage.getItem(UNLOCK_KEY)==="1";}catch(e){return false;}}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function badgeClass(s){return s.toLowerCase().replace(/\s+/g,"-");}
+function followUpHtml(d){
+ if(!d)return '<span class="muted">—</span>';
+ var today=isoOffset(0),soon=isoOffset(3);
+ if(d<today)return '<span class="overdue">'+esc(d)+' (overdue)</span>';
+ if(d===today)return '<span class="due">'+esc(d)+' (today)</span>';
+ if(d<=soon)return '<span class="due">'+esc(d)+'</span>';
+ return esc(d);
+}
+function visibleItems(){
+ var q=document.getElementById("search").value.trim().toLowerCase();
+ var f=document.getElementById("statusFilter").value;
+ var sort=document.getElementById("sortBy").value;
+ var list=state.items.filter(function(it){
+   if(f&&it.status!==f)return false;
+   if(q&&((it.company+" "+it.role+" "+it.nextStep).toLowerCase().indexOf(q)===-1))return false;
+   return true;
+ });
+ list.sort(function(a,b){
+   if(sort==="company")return a.company.localeCompare(b.company);
+   var k=sort==="applied"?"applied":"followUp";
+   return (a[k]||"9999-99-99").localeCompare(b[k]||"9999-99-99");
+ });
+ return list;
+}
+function render(){
+ var items=state.items;
+ var active=items.filter(function(i){return ["Rejected","Withdrawn","Offer"].indexOf(i.status)===-1;}).length;
+ var interviews=items.filter(function(i){return i.status==="Interview"||i.status==="Final Round";}).length;
+ var offers=items.filter(function(i){return i.status==="Offer";}).length;
+ var due=items.filter(function(i){return i.followUp&&i.followUp<=isoOffset(3)&&["Rejected","Withdrawn"].indexOf(i.status)===-1;}).length;
+ document.getElementById("stats").innerHTML=
+  [["Total",items.length],["Active",active],["In interviews",interviews],["Offers",offers],["Follow-ups due ≤3 days",due]]
+  .map(function(s){return '<div class="stat"><b>'+s[1]+'</b><span>'+s[0]+'</span></div>';}).join("");
+ document.getElementById("limitNote").textContent=isUnlocked()
+   ?"Full template unlocked: unlimited applications + CSV export."
+   :"Free demo: "+items.length+" / "+FREE_LIMIT+" applications. Unlock the full template (₹499) for unlimited rows and CSV export.";
+ var list=visibleItems();
+ document.getElementById("rows").innerHTML=list.length?list.map(function(it){
+  return "<tr><td><strong>"+esc(it.company)+"</strong>"+(it.notes?'<div class="small muted">'+esc(it.notes)+"</div>":"")+"</td>"
+   +"<td>"+esc(it.role)+"</td>"
+   +'<td><span class="badge '+badgeClass(it.status)+'">'+esc(it.status)+"</span></td>"
+   +"<td>"+esc(it.applied||"—")+"</td><td>"+followUpHtml(it.followUp)+"</td>"
+   +"<td>"+esc(it.priority)+"</td><td>"+esc(it.nextStep||"—")+"</td>"
+   +'<td class="row-actions"><button type="button" data-edit="'+esc(it.id)+'">Edit</button>'
+   +'<button type="button" data-del="'+esc(it.id)+'">Delete</button></td></tr>';
+ }).join(""):'<tr><td colspan="8" class="muted">No applications match. Add one, or reset to the sample data.</td></tr>';
+}
+function openDialog(item){
+ state.editingId=item?item.id:null;
+ document.getElementById("dialogTitle").textContent=item?"Edit application":"Add application";
+ var form=document.getElementById("editForm");
+ form.reset();
+ if(item){["company","role","status","priority","applied","followUp","nextStep","notes"].forEach(function(k){form.elements[k].value=item[k]||"";});}
+ var dlg=document.getElementById("editDialog");
+ if(typeof dlg.showModal==="function")dlg.showModal();else dlg.setAttribute("open","");
+}
+function closeDialog(){var dlg=document.getElementById("editDialog");if(dlg.open)dlg.close();else dlg.removeAttribute("open");}
+function exportCsv(){
+ if(!isUnlocked()){document.getElementById("unlockMsg").className="msg err";document.getElementById("unlockMsg").textContent="CSV export is part of the full template (₹499). Pay, get verified, then enter your activation code.";document.getElementById("pricing").scrollIntoView({behavior:"smooth"});return;}
+ var head=["Company","Role","Status","Priority","Applied","Follow-up","Next step","Notes"];
+ function cell(v){return '"'+String(v==null?"":v).replace(/"/g,'""')+'"';}
+ var lines=[head.map(cell).join(",")].concat(state.items.map(function(it){
+   return [it.company,it.role,it.status,it.priority,it.applied,it.followUp,it.nextStep,it.notes].map(cell).join(",");
+ }));
+ var blob=new Blob([lines.join("\n")],{type:"text/csv"});
+ var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="application-tracker.csv";a.click();
+ setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+}
+async function sha256Hex(text){
+ var buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(text));
+ return Array.from(new Uint8Array(buf)).map(function(b){return b.toString(16).padStart(2,"0");}).join("");
+}
+async function tryUnlock(){
+ var code=document.getElementById("unlockCode").value.trim().toUpperCase();
+ var msg=document.getElementById("unlockMsg");
+ if(!code){msg.className="msg err";msg.textContent="Enter the activation code issued after payment verification.";return;}
+ try{
+   var hash=await sha256Hex(code);
+   if(hash===UNLOCK_HASH){localStorage.setItem(UNLOCK_KEY,"1");msg.className="msg ok";msg.textContent="Unlocked — unlimited applications and CSV export are now active on this device.";render();}
+   else{msg.className="msg err";msg.textContent="That code is not valid. Check it, or contact the seller with your payment reference.";}
+ }catch(e){msg.className="msg err";msg.textContent="Unlock needs a secure (https) page. Please open the live site and try again.";}
+}
+function init(){
+ var filter=document.getElementById("statusFilter"),formStatus=document.getElementById("formStatus");
+ STATUSES.forEach(function(s){
+   var o=document.createElement("option");o.value=s;o.textContent=s;filter.appendChild(o);
+   var o2=document.createElement("option");o2.value=s;o2.textContent=s;formStatus.appendChild(o2);
+ });
+ var savedTheme=null;try{savedTheme=localStorage.getItem("application-tracker-theme");}catch(e){}
+ if(savedTheme)document.documentElement.setAttribute("data-theme",savedTheme);
+ else if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");
+ syncThemeBtn();
+ document.getElementById("themeBtn").addEventListener("click",function(){
+   var next=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+   document.documentElement.setAttribute("data-theme",next);
+   try{localStorage.setItem("application-tracker-theme",next);}catch(e){}
+   syncThemeBtn();
+ });
+ ["search","statusFilter","sortBy"].forEach(function(id){
+   document.getElementById(id).addEventListener("input",render);
+   document.getElementById(id).addEventListener("change",render);
+ });
+ document.getElementById("addBtn").addEventListener("click",function(){
+   if(!isUnlocked()&&state.items.length>=FREE_LIMIT){
+     document.getElementById("unlockMsg").className="msg err";
+     document.getElementById("unlockMsg").textContent="Free demo limit reached ("+FREE_LIMIT+" applications). Unlock the full template (₹499) for unlimited rows.";
+     document.getElementById("pricing").scrollIntoView({behavior:"smooth"});return;
+   }
+   openDialog(null);
+ });
+ document.getElementById("rows").addEventListener("click",function(ev){
+   var editId=ev.target.getAttribute&&ev.target.getAttribute("data-edit");
+   var delId=ev.target.getAttribute&&ev.target.getAttribute("data-del");
+   if(editId){var it=state.items.find(function(x){return x.id===editId;});if(it)openDialog(it);}
+   if(delId){if(window.confirm("Delete this application from your browser?")){state.items=state.items.filter(function(x){return x.id!==delId;});save();render();}}
+ });
+ document.getElementById("cancelBtn").addEventListener("click",closeDialog);
+ document.getElementById("editForm").addEventListener("submit",function(ev){
+   ev.preventDefault();
+   var f=ev.target.elements;
+   var data={company:f.company.value.trim(),role:f.role.value.trim(),status:f.status.value,priority:f.priority.value,applied:f.applied.value,followUp:f.followUp.value,nextStep:f.nextStep.value.trim(),notes:f.notes.value.trim()};
+   if(!data.company||!data.role)return;
+   if(state.editingId){var it=state.items.find(function(x){return x.id===state.editingId;});if(it)Object.assign(it,data);}
+   else{data.id="a"+Date.now().toString(36);state.items.push(data);}
+   save();closeDialog();render();
+ });
+ document.getElementById("exportBtn").addEventListener("click",exportCsv);
+ document.getElementById("unlockBtn").addEventListener("click",tryUnlock);
+ document.getElementById("resetBtn").addEventListener("click",function(){
+   if(window.confirm("Replace your entries in this browser with the fictional sample data?")){state.items=SAMPLE.slice();save();render();}
+ });
+ save();render();
+}
+function syncThemeBtn(){document.getElementById("themeBtn").textContent=document.documentElement.getAttribute("data-theme")==="dark"?"☀️ Light":"🌙 Dark";}
+if(typeof document!=="undefined")document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>
