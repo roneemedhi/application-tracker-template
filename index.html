@@ -200,6 +200,7 @@ footer{color:var(--muted);text-align:center;padding:28px 18px;border-top:1px sol
   </form>
 </dialog>
 
+<script src="https://auth.productbyronee.me/admin-check.js"></script>
 <script>
 "use strict";
 var STATUSES=["Saved","Applied","Screening","Interview","Final Round","Offer","Rejected","Withdrawn"];
@@ -358,6 +359,9 @@ function init(){
 }
 function syncThemeBtn(){document.getElementById("themeBtn").textContent=document.documentElement.getAttribute("data-theme")==="dark"?"☀️ Light":"🌙 Dark";}
 if(typeof document!=="undefined")document.addEventListener("DOMContentLoaded",init);
+
+/* Admin access (shared auth): full access, no payment. */
+(function(){function adminUnlock(){try{localStorage.setItem(UNLOCK_KEY,'1');}catch(e){}try{render();}catch(e){}}window.addEventListener('admin-unlocked',adminUnlock);if(window.__adminReady)window.__adminReady.then(function(a){if(a)adminUnlock();});})();
 </script>
 </body>
 </html>
