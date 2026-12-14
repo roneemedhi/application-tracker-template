@@ -1,23 +1,18 @@
 # Application Tracker Template
 
-> A reusable application tracker for organizing job searches, interviews, and follow-ups.
-
-🚀 **Live Interactive Demo:** [Launch App](https://productbyronee.me)  
+🚀 **Live Production App:** [https://tracker.productbyronee.me](https://tracker.productbyronee.me)
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
----
+Live: https://tracker.productbyronee.me
 
-## Overview
+Static website deployed on Cloudflare Pages. Payments via Razorpay payment link; activation after payment verification.
 
-**Application Tracker Template** is an interactive web application designed to support the workflow described above.
+## Repository Structure
 
-## Key Capabilities
+- Source code is organised in this repository (`src/` where applicable, otherwise the static site entry point).
+- `tests/` — smoke tests (`node tests/smoke.test.mjs`).
+- `.github/` — issue/pull-request templates, CODEOWNERS and CI workflow.
 
-- **Focused Workflow:** Track applications and hiring milestones.
-- **Useful Decisions:** Organize interview notes and follow-up actions.
-- **Practical Outcomes:** Reuse a simple template to manage an active job search.
+## Contributing, Security and Changelog
 
-## Tech Stack
-
-- **Frontend:** HTML, CSS, JavaScript
-- **Architecture:** Rapid AI-native 0→1 prototype built by **Ronee Medhi**
+See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md). Never commit secrets, API keys or personal information; use `.env.example` placeholders only.
