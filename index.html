@@ -85,7 +85,27 @@ footer{color:var(--muted);text-align:center;padding:28px 18px;border-top:1px sol
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media(max-width:640px){nav{display:none}.hero{padding-top:28px}th,td{padding:9px 7px}}
 </style>
-</head>
+<style id="redesign-e">/* Batch E Kanban Rail — original */
+ :root{--re-bg:#fff7ea;--re-panel:#ffffff;--re-ink:#1d2340;--re-mut:#5d647f;--re-a:#ff6b4a;--re-b:#3b4bd8;--re-line:#ead9bd}
+ [data-theme="dark"]{--re-bg:#14172b;--re-panel:#1e2242;--re-ink:#f4f1ff;--re-mut:#b9bde0;--re-a:#ff8a70;--re-b:#8ea0ff;--re-line:#343a68}
+ body{background:radial-gradient(600px 360px at 95% 0,color-mix(in srgb,var(--re-a) 18%,transparent),transparent 60%),repeating-linear-gradient(90deg,transparent 0 47px,color-mix(in srgb,var(--re-line) 45%,transparent) 47px 48px),var(--re-bg)!important;color:var(--re-ink)!important}
+ h1{font-size:clamp(2.3rem,6.8vw,4.5rem)!important;line-height:1.02!important;letter-spacing:-.04em}
+ .price-chip{background:var(--re-a)!important;color:#fff!important;border-radius:999px;padding:.45rem .9rem;font-weight:800;display:inline-block;transform:rotate(-1deg)}
+ .card,.feature{background:var(--re-panel)!important;border:1px solid var(--re-line)!important;border-radius:20px!important;box-shadow:0 12px 34px rgba(40,30,0,.10);transition:transform .25s}
+ .card:hover,.feature:hover{transform:translateY(-3px) rotate(-.25deg)}
+ .btn{border-radius:999px!important;transition:transform .2s}.btn:hover{transform:translateY(-2px)}
+ .btn-primary{background:linear-gradient(120deg,var(--re-b),var(--re-a))!important;color:#fff!important;border:0!important}
+ .sample-banner{border:2px dashed var(--re-a)!important;border-radius:16px}
+ input:focus,select:focus{outline:3px solid color-mix(in srgb,var(--re-b) 45%,transparent)!important}
+ 
+.re-art{margin:1.6rem 0;max-width:680px;color:var(--re-ink);animation:reIn .7s ease both}
+.re-art svg{width:100%;height:auto;display:block}
+.re-art figcaption{font-size:.86rem;color:var(--re-mut);margin-top:.45rem;font-style:italic}
+@keyframes reIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:640px){.re-art{margin:1.1rem 0}h1{max-width:none}}
+@media(prefers-reduced-motion:reduce){.re-art{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style></head>
 <body>
 <header class="top"><div class="top-in">
   <div class="brand">Application<span>Tracker</span> Template</div>
@@ -99,7 +119,7 @@ footer{color:var(--muted);text-align:center;padding:28px 18px;border-top:1px sol
 <main class="wrap">
   <section class="hero">
     <div class="price-chip">Free sample demo · Full template ₹499 one-time</div>
-    <h1>Track every job application.<br>Never miss a follow-up.</h1>
+    <h1>Track every job application.<br>Never miss a follow-up.</h1><figure class="re-art" aria-hidden="true"><svg viewBox="0 0 640 300"><path d="M30 255 H610" stroke="currentColor" stroke-width="5" stroke-linecap="round" opacity=".35"/><g font-family="sans-serif" font-weight="700" font-size="16"><g><rect x="45" y="55" width="150" height="185" rx="20" fill="#3b4bd8"/><text x="70" y="92" fill="#fff">APPLIED</text><rect x="65" y="112" width="110" height="34" rx="10" fill="#fff" opacity=".92"/><rect x="65" y="158" width="110" height="34" rx="10" fill="#fff" opacity=".65"/></g><g><rect x="245" y="35" width="150" height="205" rx="20" fill="#ff6b4a"/><text x="268" y="72" fill="#fff">INTERVIEW</text><rect x="265" y="92" width="110" height="34" rx="10" fill="#fff"/><circle cx="365" cy="175" r="24" fill="none" stroke="#fff" stroke-width="6"/><path d="M365 160v16l12 8" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></g><g><rect x="445" y="65" width="150" height="175" rx="20" fill="#0f9d7a"/><text x="478" y="102" fill="#fff">FOLLOW-UP</text><path d="M485 160l28 28 52-58" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g></g><path d="M200 145h38M400 135h38" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M228 132l14 13-14 13M428 122l14 13-14 13" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg><figcaption>Applied → interview → follow-up, on one calm rail.</figcaption></figure>
     <p>A private, browser-only tracker for your job search: statuses, follow-up dates and next steps, saved only on your own device. No account, no server, no spreadsheet chaos.</p>
     <a class="btn btn-primary" href="#demo">Try the free demo</a>
     <a class="btn" href="#pricing">Unlock the full template</a>
@@ -200,7 +220,6 @@ footer{color:var(--muted);text-align:center;padding:28px 18px;border-top:1px sol
   </form>
 </dialog>
 
-<script src="https://auth.productbyronee.me/admin-check.js"></script>
 <script>
 "use strict";
 var STATUSES=["Saved","Applied","Screening","Interview","Final Round","Offer","Rejected","Withdrawn"];
@@ -359,9 +378,6 @@ function init(){
 }
 function syncThemeBtn(){document.getElementById("themeBtn").textContent=document.documentElement.getAttribute("data-theme")==="dark"?"☀️ Light":"🌙 Dark";}
 if(typeof document!=="undefined")document.addEventListener("DOMContentLoaded",init);
-
-/* Admin access (shared auth): full access, no payment. */
-(function(){function adminUnlock(){try{localStorage.setItem(UNLOCK_KEY,'1');}catch(e){}try{render();}catch(e){}}window.addEventListener('admin-unlocked',adminUnlock);if(window.__adminReady)window.__adminReady.then(function(a){if(a)adminUnlock();});})();
 </script>
 </body>
 </html>
