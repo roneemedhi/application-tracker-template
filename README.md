@@ -1,18 +1,36 @@
-# Application Tracker Template
+# Application Tracker Template (private repo: application-tracker-template)
 
-🚀 **Live Production App:** [https://tracker.productbyronee.me](https://tracker.productbyronee.me)
-🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+Static, self-contained `index.html` — no build step, no dependencies, ₹0 hosting.
 
-Live: https://tracker.productbyronee.me
+## Privacy (critical)
+- Public demo contains **fictional SAMPLE data only**, clearly labelled.
+- No real applications, companies, contacts or tracker data are in this repo. The real tracker stays private in Muse and must never be exported into this project.
+- Buyer entries live only in their browser localStorage; nothing is sent to a server.
 
-Static website deployed on Cloudflare Pages. Payments via Razorpay payment link; activation after payment verification.
+## Deploy (parent/Ronee only — not done yet)
+- Private GitHub repo: `application-tracker-template`
+- Cloudflare Pages: connect repo (or direct-upload this folder/zip), framework preset **None**, no build command, output directory `/` (root).
+- Custom domain: `tracker.productbyronee.me`
+- Cost: ₹0 on Cloudflare Pages free tier.
 
-## Repository Structure
+## Product
+- Free demo: sample rows, add/edit locally, statuses, follow-up dates, search/filter/sort, up to 10 rows.
+- Full template: **₹499, enquiry only (payments paused)**. Do not pay yet; enquire by email, LinkedIn or productbyronee.me. Existing buyers keep their activation code, which unlocks unlimited rows + CSV export.
+- Activation code is verified against a SHA-256 hash in `index.html`
+  (`UNLOCK_HASH`). The code itself is **not** stored in this repo — existing buyers only; do not issue new codes until fixed payment links are verified, and rotate it (new code → new hash) if leaked.
+  Note: client-side unlock is a convenience gate, not DRM.
 
-- Source code is organised in this repository (`src/` where applicable, otherwise the static site entry point).
-- `tests/` — smoke tests (`node tests/smoke.test.mjs`).
-- `.github/` — issue/pull-request templates, CODEOWNERS and CI workflow.
+## Files
+- `index.html` — entire app (UI, styles, JS, SEO, policies).
+- `README.md` — this file.
 
-## Contributing, Security and Changelog
+## Payments paused — enquiry only (fail-closed, 18 Dec 2026)
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md). Never commit secrets, API keys or personal information; use `.env.example` placeholders only.
+Do not pay for Application Tracker Template (₹499 full template) right now and do not deploy any old zip containing a payment link.
+Paid options are enquiry only until fixed payment links are verified:
+- Email: mailto:ronee@productbyronee.me (subject: Enquiry: Application Tracker Template — ₹499 full template)
+- LinkedIn: https://www.linkedin.com/in/roneemedhi
+- Portfolio: https://productbyronee.me
+
+Free mode is unchanged. Existing buyers keep their existing entitlement / activation code where the app has one; do not delete entitlements.
+Local patch only: not deployed, committed or pushed.

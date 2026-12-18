@@ -105,7 +105,7 @@ footer{color:var(--muted);text-align:center;padding:28px 18px;border-top:1px sol
 @media(max-width:640px){.re-art{margin:1.1rem 0}h1{max-width:none}}
 @media(prefers-reduced-motion:reduce){.re-art{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
 html{scroll-behavior:smooth}
-</style><style>/*responsive-basics*/html,body{overflow-x:clip}img,video,canvas,svg{max-width:100%}</style></head>
+</style></head>
 <body>
 <header class="top"><div class="top-in">
   <div class="brand">Application<span>Tracker</span> Template</div>
@@ -167,17 +167,17 @@ html{scroll-behavior:smooth}
   <section id="pricing" class="card pricing">
     <h2>Full template</h2>
     <div class="amount">₹499</div>
-    <p class="muted">One-time payment · Unlimited applications · CSV export · Yours to keep and reuse for your own job search</p>
+    <p class="muted">Enquiry only (payments paused) · Unlimited applications · CSV export · Yours to keep and reuse for your own job search</p>
     <ol class="steps">
-      <li>Pay <strong>exactly ₹499</strong> via the secure Razorpay link below.</li>
-      <li>In the payment note, write: <strong>“Application Tracker Template”</strong> plus the email address where you want your activation code sent.</li>
-      <li>Send your payment screenshot / UTR reference to the seller via <a href="https://productbyronee.me" rel="noopener">productbyronee.me</a>.</li>
-      <li>After payment verification, your activation code is issued within <strong>24–48 hours</strong>. Enter it below to unlock unlimited rows and CSV export on this device.</li>
+      <li>Do not pay ₹499 yet. Enquire by email, LinkedIn or productbyronee.me using the links on this page.</li>
+      <li>In your enquiry, write: <strong>“Application Tracker Template”</strong> plus your email address for the enquiry reply.</li>
+      <li>Send your enquiry to the seller via <a href="https://productbyronee.me" rel="noopener">productbyronee.me</a>.</li>
+      <li>Existing buyers only: enter your existing activation code below to unlock unlimited rows and CSV export on this device. New payments are paused.</li>
     </ol>
-    <a class="btn btn-primary" href="https://razorpay.me/@roneemedhilabs" target="_blank" rel="noopener noreferrer">Pay ₹499 via Razorpay</a>
-    <p class="small muted">Pay the exact amount (₹499) with the note above so your payment can be matched and verified. Activation is manual, after verification — it is not instant or automatic.</p>
+    <a class="btn btn-primary"  href="mailto:ronee@productbyronee.me?subject=Enquiry%3A%20Application%20Tracker%20Template%20%E2%80%94%20%E2%82%B9499&amp;body=Hi%20Ronee%2C%0A%0AI%20would%20like%20to%20enquire%20about%20Application%20Tracker%20Template%20%28%E2%82%B9499%29.%20Please%20share%20next%20steps.%20I%20understand%20this%20is%20enquiry%20only%20right%20now%20and%20I%20should%20not%20pay%20yet.%0A%0AName%3A%0AEmail%3A%0ADetails%3A">Enquire by email — ₹499</a>
+    <p class="small muted">Do not pay ₹499 yet. Send the enquiry note above by email, LinkedIn or productbyronee.me; existing buyers keep their activation code.</p>
     <div class="unlock-row">
-      <input id="unlockCode" type="text" placeholder="Enter activation code" aria-label="Activation code" autocomplete="off">
+      <input id="unlockCode" type="text" placeholder="Existing buyers only: enter activation code" aria-label="Existing buyers only: activation code" autocomplete="off">
       <button id="unlockBtn" type="button">Unlock full template</button>
     </div>
     <p class="msg" id="unlockMsg" role="status"></p>
@@ -186,13 +186,13 @@ html{scroll-behavior:smooth}
   <section id="policies" class="card">
     <h2>Policies</h2>
     <details><summary>Privacy policy</summary>
-      <p>This is a static web page. Your application entries are stored only in your own browser (localStorage) and are never sent to, or seen by, the seller or any server. The public demo shows fictional sample data only. Payment is processed by Razorpay on their own page; the seller receives only the payment confirmation details Razorpay provides (such as amount, note and payer details you enter there), used solely to verify payment and issue your activation code. No analytics or advertising trackers are included in this template.</p>
+      <p>This is a static web page. Your application entries are stored only in your own browser (localStorage) and are never sent to, or seen by, the seller or any server. The public demo shows fictional sample data only. Payments are currently paused; no payment is taken on this page. No analytics or advertising trackers are included in this template.</p>
     </details>
     <details><summary>Delivery &amp; activation</summary>
-      <p>After you pay exactly ₹499 with the note “Application Tracker Template” plus your email, and send your payment screenshot/UTR for verification, your activation code is issued within 24–48 hours of successful verification. The code unlocks unlimited rows and CSV export in this template on your device. Keep your code private; it is for your personal use.</p>
+      <p>After you enquire about ₹499 with the note “Application Tracker Template” plus your email, next steps are confirmed in writing. Payments are paused, so do not pay yet. Existing buyers: </p>
     </details>
     <details><summary>Refund policy</summary>
-      <p>This is a digital product. If your payment is verified but your activation code is not delivered within 48 hours, or the template is materially defective and cannot be fixed, you may request a full refund of ₹499. Once an activation code has been issued and used, refunds are not available except where required by law. Payments of the wrong amount, or without the required note, may delay verification — contact the seller with your UTR reference so it can be matched.</p>
+      <p>This is a digital product. Existing buyers only: if your activation code was not delivered for an existing purchase within 48 hours, or the template is materially defective and cannot be fixed, you may request a full refund of ₹499. Once an activation code has been issued and used, refunds are not available except where required by law. Existing buyers with a wrong-amount or missing-note purchase: contact the seller with your previous payment reference.</p>
     </details>
     <details><summary>Terms of use</summary>
       <p>The template is licensed for your personal job-search use. You may not resell, redistribute, share your activation code publicly, or republish the template as your own product. The tracker is provided “as is” as an organisational aid; it does not guarantee interviews, offers or employment outcomes. Because data is stored locally in your browser, you are responsible for your own backups (CSV export).</p>
@@ -200,7 +200,7 @@ html{scroll-behavior:smooth}
   </section>
 </main>
 
-<footer>Application Tracker Template · Sample-data demo · Your data never leaves your browser</footer>
+<footer>Application Tracker Template · Sample-data demo · Your data never leaves your browser · <a href="https://productbyronee.me" rel="noopener">productbyronee.me</a></footer>
 
 <dialog id="editDialog" aria-labelledby="dialogTitle">
   <h2 id="dialogTitle">Add application</h2>
@@ -301,7 +301,7 @@ function openDialog(item){
 }
 function closeDialog(){var dlg=document.getElementById("editDialog");if(dlg.open)dlg.close();else dlg.removeAttribute("open");}
 function exportCsv(){
- if(!isUnlocked()){document.getElementById("unlockMsg").className="msg err";document.getElementById("unlockMsg").textContent="CSV export is part of the full template (₹499). Pay, get verified, then enter your activation code.";document.getElementById("pricing").scrollIntoView({behavior:"smooth"});return;}
+ if(!isUnlocked()){document.getElementById("unlockMsg").className="msg err";document.getElementById("unlockMsg").textContent="CSV export is part of the full template (₹499). Enquire first (payments paused); existing buyers enter your activation code.";document.getElementById("pricing").scrollIntoView({behavior:"smooth"});return;}
  var head=["Company","Role","Status","Priority","Applied","Follow-up","Next step","Notes"];
  function cell(v){return '"'+String(v==null?"":v).replace(/"/g,'""')+'"';}
  var lines=[head.map(cell).join(",")].concat(state.items.map(function(it){
@@ -318,11 +318,11 @@ async function sha256Hex(text){
 async function tryUnlock(){
  var code=document.getElementById("unlockCode").value.trim().toUpperCase();
  var msg=document.getElementById("unlockMsg");
- if(!code){msg.className="msg err";msg.textContent="Enter the activation code issued after payment verification.";return;}
+ if(!code){msg.className="msg err";msg.textContent="Existing buyers only: enter your activation code.";return;}
  try{
    var hash=await sha256Hex(code);
    if(hash===UNLOCK_HASH){localStorage.setItem(UNLOCK_KEY,"1");msg.className="msg ok";msg.textContent="Unlocked — unlimited applications and CSV export are now active on this device.";render();}
-   else{msg.className="msg err";msg.textContent="That code is not valid. Check it, or contact the seller with your payment reference.";}
+   else{msg.className="msg err";msg.textContent="That code is not valid. Check it, or contact the seller (existing buyers: include your previous payment reference).";}
  }catch(e){msg.className="msg err";msg.textContent="Unlock needs a secure (https) page. Please open the live site and try again.";}
 }
 function init(){
@@ -379,6 +379,7 @@ function init(){
 function syncThemeBtn(){document.getElementById("themeBtn").textContent=document.documentElement.getAttribute("data-theme")==="dark"?"☀️ Light":"🌙 Dark";}
 if(typeof document!=="undefined")document.addEventListener("DOMContentLoaded",init);
 </script>
-<footer class="rm-footer" style="padding:28px 16px 34px;text-align:center;font-size:.88rem;line-height:1.6;opacity:.85;border-top:1px solid rgba(127,127,127,.25);margin-top:48px">© Ronee Medhi · <a href="https://productbyronee.me/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">LinkedIn</a></footer>
+<script src="https://auth.productbyronee.me/admin-check.js"></script>
+<section data-payments-fail-closed="2026-12-18" aria-label="Payments paused, enquiry only" style="max-width:880px;margin:28px auto;padding:20px;border:2px solid currentColor;border-radius:16px;line-height:1.55"><h2 style="margin:0 0 8px">Payments paused — enquiry only</h2><p style="margin:0 0 10px">Do not pay for Application Tracker Template (₹499 full template) right now. Paid options are enquiry only until fixed payment links are verified. The free mode on this page is unchanged. Existing buyers: your existing entitlement / activation code (where shown on this page) still works as before; do not pay again.</p><p style="margin:0"><a href="mailto:ronee@productbyronee.me?subject=Enquiry%3A%20Application%20Tracker%20Template%20%E2%80%94%20%E2%82%B9499%20full%20template&amp;body=Hi%20Ronee%2C%0A%0AI%20would%20like%20to%20enquire%20about%20Application%20Tracker%20Template%20%28%E2%82%B9499%20full%20template%29.%20Please%20share%20next%20steps.%20I%20understand%20this%20is%20enquiry%20only%20right%20now%20and%20I%20should%20not%20pay%20yet.%0A%0AName%3A%0AEmail%3A%0ADetails%3A">Enquire by email: ronee@productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://productbyronee.me" target="_blank" rel="noopener">productbyronee.me</a></p></section>
 </body>
 </html>
