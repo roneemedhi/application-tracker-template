@@ -7,6 +7,8 @@ A reusable application tracker for organising searches, interviews and follow-up
 
 ![Application Tracker Template demo with fictional sample application rows, statuses and follow-up dates](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 A reusable application tracker for organising searches, interviews and follow-ups, with fictional sample data in the demo.
