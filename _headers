@@ -1,0 +1,14 @@
+# Cloudflare Pages response headers. Deploy root must be the repo root.
+# script-src has no unsafe-inline: theme.js and app.js are external, the
+# admin check loads from auth.productbyronee.me, and the sha256 hash covers
+# only the non-executable JSON-LD data block. style-src keeps unsafe-inline
+# for styles the central admin check may inject.
+/*
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; object-src 'none'; script-src 'self' https://auth.productbyronee.me 'sha256-YbS4XG7qvgUnMpHkhENVpwhSrnACyGzlgjwDbuezV54='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://auth.productbyronee.me; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cache-Control: public, max-age=0, must-revalidate
