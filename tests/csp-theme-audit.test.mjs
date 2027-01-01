@@ -1,0 +1,25 @@
+import assert from "node:assert";
+import { readFileSync, existsSync } from "node:fs";
+const html = readFileSync("index.html", "utf8");
+assert.ok(html.includes('src="theme.js"'), "external pre-paint theme script");
+assert.ok(html.includes('src="app.js"'), "external app script");
+assert.ok(html.includes('href="styles.css"'), "external stylesheet");
+assert.ok(!/<script(?![^>]*(?:src=|application\/ld\+json))[^>]*>/.test(html), "no inline executable script");
+assert.ok(!/\son\w+=/.test(html), "no inline handlers");
+assert.ok(!/<style[\s>]/.test(html), "no inline style block");
+assert.ok(!/\sstyle=/.test(html), "no inline style attributes");
+assert.ok(html.includes("data-theme-toggle") && html.includes('aria-pressed="false"'), "toggle aria-pressed");
+assert.ok(html.includes("© Ronee Medhi · ") && html.includes(">productbyronee.me</a> · ") && html.includes(">LinkedIn</a>"), "exact footer");
+for (const f of ["theme.js", "app.js", "styles.css", "_headers", "favicon.svg"])
+  assert.ok(existsSync(f), `missing ${f}`);
+const theme = readFileSync("theme.js", "utf8");
+assert.ok(theme.includes("application-tracker-theme") && theme.includes("prefers-color-scheme: dark"), "existing theme key + system preference");
+assert.ok(theme.includes("aria-pressed"), "toggle aria-pressed synced");
+const hdrs = readFileSync("_headers", "utf8");
+assert.ok(hdrs.includes("script-src 'self' https://auth.productbyronee.me"), "CSP script-src self + auth");
+const cspLine = hdrs.split("\n").find(l => l.includes("Content-Security-Policy:")) || "";
+assert.ok(!/script-src[^;]*unsafe-inline/.test(cspLine), "no unsafe-inline scripts");
+const css = readFileSync("styles.css", "utf8");
+assert.ok(css.includes('[data-theme="dark"]'), "dark theme styled");
+assert.ok(!/fonts\.gstatic|fonts\.googleapis/.test(css + html), "no external font host");
+console.log("application-tracker-template csp theme audit tests passed");

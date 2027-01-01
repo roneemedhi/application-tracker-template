@@ -30,7 +30,7 @@ The full template is listed at ₹499, enquiry only while payments are paused, s
 
 ## Tech Stack
 
-Static HTML, CSS and JavaScript in a single `index.html`. No build step and no dependencies.
+Static HTML, CSS and JavaScript: `index.html` with external `styles.css`, `theme.js` (pre-paint light and dark theme) and `app.js`, plus a Cloudflare Pages `_headers` content security policy. No build step and no dependencies. The deploy root must be the repository root so those files sit beside `index.html`.
 
 ## Quickstart
 
